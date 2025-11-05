@@ -1,0 +1,143 @@
+import java.util.Random;
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        boolean salir = false;
+        while (!salir){
+        System.out.println("Hola \uD83D\uDC4B, ¿con qué programa quieres trabajar?\uD83D\uDCBB ");
+        System.out.println("La opción 0 es la calculadora básica.\uD83E\uDDEE");
+        System.out.println("La opción 1 es el clasificador de números. \uD83E\uDD16");
+        System.out.println("El número 2 corresponde al conversor de temperatura. ❄\uFE0F\uD83D\uDD25");
+        System.out.println("La opción 3 es el generador de saludos aleatorios. \uD83C\uDF89");
+        System.out.println("La opción 4 es la calculadora de edad. \uD83C\uDF82");
+        System.out.println("Pulsa la opcion 5 para cerrar programa⛔");
+        int opcion = sc.nextInt();
+
+        System.out.println("Genial \uD83D\uDE0E Has escogido la opción: " + opcion);
+
+        switch (opcion) {
+            case 0:
+                System.out.println("Has escojido la calculadora \uD83E\uDDEE");
+                System.out.println("Introduce el numero a operar:");
+                double numero1 = sc.nextInt();
+                System.out.println("Que operacion quieres hacer '*' '/' '-' '+':");
+                char operador = sc.next().charAt(0);
+                System.out.println("Cual es el siguiente numero a operar:");
+                double numero2 = sc.nextInt();
+
+                if (operador == '/') {
+                    System.out.println(numero1 / numero2);
+                }//En este caso se escoje la division por lo tanto divide
+                else if (operador == '*') {
+                    System.out.println(numero1 * numero2);
+                }//En este caso se escoje la multiplicacion por lo tanto multiplica
+                else if (operador == '-') {
+                    System.out.println(numero1 - numero2);
+                }//En este caso se escoje la resta por lo tanto resta
+                else if (operador == '+') {
+                    System.out.println(numero1 + numero2);
+                }//En este caso se escoje la suma por lo tanto suma
+                break;
+            case 1:
+                System.out.println("Elija el numero a classificar 🔢");
+                int numero = sc.nextInt();
+
+                if (numero >= 0) {
+                    System.out.println("El numero es positivo ➕");
+                }
+                if (numero <= 0) {
+                    System.out.println("El numero es negativo ➖");
+                }
+                if (numero % 2 == 0) {
+                    System.out.println("El numero es par");
+                } else {
+                    System.out.println("El numero es impar");
+                }
+                break;
+            case 2:
+                System.out.println("Elija su unidad de Temperatura: 🌡️");
+                System.out.println("Celsius = 0 o Fahrenheit = 1");
+
+                int valor = sc.nextInt(); // Se escoge la unidad de medida
+
+                System.out.println("Indique el número de gardos que quiere convertir:");
+                int valor1 = sc.nextInt(); //Grados escogidos
+
+
+                if (valor == 0) {
+                    float celsiusToFahrenheit = (valor1 * 1.8f) + 32f;
+                    System.out.println(valor1 + " grados Celsius convertido en grados Fahrenheit equivale a " + celsiusToFahrenheit + " grados");
+                    //Conversor de Celsius a Fahrenheit
+                } else if (valor == 1) {
+                    float fahrenheitToCelsius = ((valor1 - 32) * 0.55555f);
+                    System.out.println(valor1 + " grados Fahrenheit convertido en grados Celsius equivale a " + fahrenheitToCelsius + " grados");
+                    //Conversor Fahrenheit a Celsius
+                }
+                break;
+            case 3:
+                System.out.println("Hola, como te llamas?");
+                String nombre = sc.nextLine();
+                Random random = new Random();
+
+                int numero10 = random.nextInt(6);
+
+                switch (numero10) {
+                    case 0:
+                        System.out.println("\uD83D\uDC4B ¡Hola! ¿Cómo va todo? " + nombre);
+                        break;
+                    case 1:
+                        System.out.println("🌞 ¡Muy buenas! Espero que estés teniendo un gran día. " + nombre);
+                        break;
+                    case 2:
+                        System.out.println("\uD83D\uDE4C ¡Hey! ¿Qué tal estás? " + nombre);
+                        break;
+                    case 3:
+                        System.out.println("\uD83D\uDE0A ¡Buenas! Me alegra verte por aquí. " + nombre);
+                        break;
+                    case 4:
+                        System.out.println("\uD83D\uDCAC ¡Saludos! ¿Qué cuentas de nuevo? " + nombre);
+                        break;
+                    case 5:
+                        System.out.println("✨ ¡Ey! ¡Qué alegría verte de nuevo! ¿Cómo te va todo? " + nombre);
+                        break;
+                }
+                break;
+            case 4:
+                System.out.println("Calculo tu eddad a traves del año que te parió tu Mama");
+                System.out.println("En que año Naciste: ");
+
+                int valor10 = sc.nextInt(); // Se escoge un año de nacimiento ex: 2007
+
+
+        /* Aqui se clasifica la edad de los participantes, una vez ellos ponen su año de nacimiento,
+        nuestro programa calcula su edad y lo clasifica dependiendo de lo mayor que sea.
+
+ */
+                if (valor10 >= 1850 && valor10 <= 1990) {
+                    int calculo = (2025 - valor10);
+                    System.out.println("Tienes " + calculo + ", estas en la entrada de la Tercera Edad \uD83D\uDC74\uD83C\uDFFB");
+                }
+                if (valor10 >= 1990 && valor10 < 2007) {
+                    int calculo1 = (2025 - valor10);
+                    System.out.println("Tienes " + calculo1 + ", estas haciendote mayor \uD83E\uDDD4\u200D♀\uFE0F");
+                }
+                if (valor10 >= 2007 && valor10 <= 2020) {
+                    int calculo2 = (2025 - valor10);
+                    System.out.println("Tienes " + calculo2 + ", aprovecha bien el tiempo ⏳");
+                }
+                if (valor10 >= 2020 && valor10 <= 2025) {
+                    int calculo3 = (2025 - valor10);
+                    System.out.println("Tienes " + calculo3 + ", deja la tecnologia \uD83C\uDFAD");
+                }
+                break;
+            case 5:
+                salir = true;
+                break;
+        }
+        }
+
+        }
+}
