@@ -1,0 +1,37 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+
+        System.out.println("Calculo tu eddad a traves del año que te parió tu Mama");
+        System.out.println("En que año Naciste: ");
+
+        int valor = sc.nextInt(); // Se escoge un año de nacimiento ex: 2007
+
+
+/* Aqui se clasifica la edad de los participantes, una vez ellos ponen su año de nacimiento,
+        nuestro programa calcula su edad y lo clasifica dependiendo de lo mayor que sea.
+
+ */
+        if (valor >= 1850 && valor <= 1990) {
+            int calculo = (2025 - valor);
+            System.out.println("Tienes " + calculo + ", estas en la entrada de la Tercera Edad \uD83D\uDC74\uD83C\uDFFB");
+        }
+        if (valor >= 1990 && valor < 2007) {
+            int calculo1 = (2025 - valor);
+            System.out.println("Tienes " + calculo1 + ", estas haciendote mayor \uD83E\uDDD4\u200D♀\uFE0F");
+        }
+        if (valor >= 2007 && valor <= 2020) {
+            int calculo2 = (2025 - valor);
+            System.out.println("Tienes " + calculo2 + ", aprovecha bien el tiempo ⏳");
+        }
+        if (valor >= 2020 && valor <= 2025) {
+            int calculo3 = (2025 - valor);
+            System.out.println("Tienes " + calculo3 + ", deja la tecnologia \uD83C\uDFAD");
+        }
+
+    }
+
+}
