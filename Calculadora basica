@@ -1,0 +1,29 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Introduce el numero a operar:");
+        double numero1 = sc.nextInt();
+        System.out.println("Que operacion quieres hacer '*' '/' '-' '+':");
+        char operador = sc.next().charAt(0);
+        System.out.println("Cual es el siguiente numero a operar:");
+        double numero2 = sc.nextInt();
+
+        if (operador == '/'){
+            System.out.println(numero1 / numero2);
+        }//En este caso se escoje la division por lo tanto divide
+        else if (operador == '*'){
+            System.out.println(numero1 * numero2);
+        }//En este caso se escoje la multiplicacion por lo tanto multiplica
+        else if (operador == '-'){
+            System.out.println(numero1 - numero2);
+        }//En este caso se escoje la resta por lo tanto resta
+        else if (operador == '+'){
+            System.out.println(numero1 + numero2);
+        }//En este caso se escoje la suma por lo tanto suma
+
+    }
+
+}
