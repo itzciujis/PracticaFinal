@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Elija su unidad de Temperatura: ");
+        System.out.println("Elija su unidad de Temperatura: 🌡️");
         System.out.println("Celsius = 0 o Fahrenheit = 1");
 
         int valor = sc.nextInt(); // Se escoge la unidad de medida
