@@ -1,0 +1,44 @@
+import java.util.Random;
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Hola, como te llamas?");
+        String nombre = sc.nextLine();
+        Random random = new Random();
+
+        int numero = random.nextInt(6);
+
+        switch (numero){
+            case 0:
+                System.out.println("\uD83D\uDC4B ¡Hola! ¿Cómo va todo? " + nombre);
+                break;
+            case 1:
+                System.out.println("🌞 ¡Muy buenas! Espero que estés teniendo un gran día. " + nombre);
+                break;
+            case 2:
+                System.out.println("\uD83D\uDE4C ¡Hey! ¿Qué tal estás? " + nombre);
+                break;
+            case 3:
+                System.out.println("\uD83D\uDE0A ¡Buenas! Me alegra verte por aquí. " + nombre);
+                break;
+            case 4:
+                System.out.println("\uD83D\uDCAC ¡Saludos! ¿Qué cuentas de nuevo? " + nombre);
+                break;
+            case 5:
+                System.out.println("✨ ¡Ey! ¡Qué alegría verte de nuevo! ¿Cómo te va todo? " + nombre);
+                break;
+        }
+    }
+
+}
+/*
+👋 ¡Hola! ¿Cómo va todo?
+🌞 ¡Muy buenas! Espero que estés teniendo un gran día.
+🙌 ¡Hey! ¿Qué tal estás?
+😊 ¡Buenas! Me alegra verte por aquí.
+💬 ¡Saludos! ¿Qué cuentas de nuevo?
+✨ ¡Ey! ¡Qué alegría verte de nuevo! ¿Cómo te va todo?
+ */
